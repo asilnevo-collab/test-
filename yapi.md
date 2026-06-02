@@ -1,0 +1,1 @@
+öğrendiğin tüm şeyleri mimari.md ve genel kod yapısını ise development.md dosyasına yaz bu proje için yapılan tüm güncellemeler bu 2 dosyada olsun eğer bu dosya yoksa oluştur
